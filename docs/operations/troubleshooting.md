@@ -50,7 +50,7 @@ Logo 不显示时检查静态文件是否进入镜像、响应状态与 `Content
 ## NodeLoc 等级显示不对
 
 - 注册来源只看账号最初由哪个提供方创建。
-- 实际会员等级只看该账号在 `oauth_account_bindings.external_level_code` 保存的 `TL0`–`TL4`，不回退 `users.level`。
+- 实际会员等级只看该账号在 `oauth_account_bindings.external_level_code` 保存的 `TL0`–`TL8`，不回退 `users.level`。
 - 本站配额等级显示 `L0`–`L4`，不能拿来推断 NodeLoc 等级。
 - “等级待同步”表示绑定存在但缺少可信等级，可重新授权同一个 NodeLoc 身份。
 - 检查后台 TL 到 L 映射和“登录时同步第三方等级”。
